@@ -416,3 +416,7 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+
+# Claves locales (no subir)
+appsettings.Development.json
+.env
